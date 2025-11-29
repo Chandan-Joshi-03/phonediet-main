@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PhoneDiet – AI Phone Cleaner & Storage Saver</title>
+
+    <!-- ⭐ ADD THESE TWO LINES HERE ⭐ -->
+    <link rel="manifest" href="/manifest.json" />
+    <script>
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("/sw.js");
+      }
+    </script>
+    <!-- ⭐ END OF NEW LINES ⭐ -->
+
+    <meta name="description" content="Free up gigabytes instantly with PhoneDiet. Remove duplicate photos, clean WhatsApp junk, and boost phone performance with AI-powered cleaning." />
+    <meta name="author" content="PhoneDiet" />
+    <meta name="keywords" content="phone cleaner, storage cleaner, duplicate photo remover, WhatsApp cleaner, phone optimizer, free storage" />
+
+    <meta property="og:title" content="PhoneDiet – AI Phone Cleaner & Storage Saver" />
+    <meta property="og:description" content="Free up gigabytes instantly with AI-powered phone cleaning. Remove duplicates, clean WhatsApp junk, and boost performance." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Lovable" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

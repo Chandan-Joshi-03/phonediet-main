@@ -1,0 +1,4 @@
+project_id = "lumjurccbrmxwzwtegqm"
+
+[functions.ai-storage-suggestions]
+verify_jwt = false
